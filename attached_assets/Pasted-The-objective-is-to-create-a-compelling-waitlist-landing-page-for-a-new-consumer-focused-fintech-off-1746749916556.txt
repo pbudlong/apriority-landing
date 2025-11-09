@@ -1,0 +1,14 @@
+The objective is to create a compelling waitlist landing page for a new consumer-focused fintech offering from apriority.ai. Previously, they have only offered their service to employers (for their employees as a benefit) and are now planning to provide a DTC service.
+ 
+
+The landing page will be focused on signing up users interested in try the service pre-launch where a certain number of users will be selected off the list every day and be given an access code to use the service for free (normally costs $5/mo per employee to an employer and when offered directly to consumers post launch will be priced around $10/mo). The page itself should include persuasive copy, compelling visuals including a demo video, social proof, and a clear call-to-action (CTA) to encourage visitors to take the desired action. 
+
+
+
+Some example landing pages include: https://www.coldly.ai/, https://www.wealthsimple.com/en-ca/
+
+
+The output should be a zipped bundle containing html pages that can be rendered on netlify. 
+
+
+For context, Apriority is a debt optimization company in the US whose first product is a web app that ensures its users pay the lowest amount possible on their personal debt including mortgages, student loans, auto loans and personal loans. It does this by constantly monitoring a user’s complete debt portfolio through all market fluctuations and life changes using a patented machine learning debt optimizer. It then notifies users when savings are found and guides them through all available options to apply those savings to their overall debt portfolio. The traditional approach to getting a mortgage quote involves submitting a single application to a lead provider and then getting back a handful of individual quotes, which was a process pioneered by Lending Tree over 25 years ago that is still predominant today. With Apriority, dozens of applications are submitted behind the scenes, returning thousands of quotes, but only surfacing the best ones to the user. By treating a user’s financial products as a portfolio rather than a collection of individual instruments, the debt optimizer is able to access the lowest price quotes on the market, while also personalizing the recommendations to each user’s overall financial situation. In addition, Apriority pre-negotiates super low refinance rates with lenders while not selling any user leads to them, so users already have a head start on lower quotes and won't get any annoying robocalls & texts that are so prevalent with the Lending Tree model.
